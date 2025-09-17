@@ -6,7 +6,8 @@ function sendEmail(event){
         phone: document.getElementById("telefono").value,
         email: document.getElementById("email").value,
         projectType: document.getElementById("tipo-proyecto").value,
-        msg: document.getElementById("msg").value
+        msg: document.getElementById("msg").value,
+        logo: URL("./img/logo.png")
     }
 
     emailjs.send("service_0jhon8p", "template_szsot9e", params)
